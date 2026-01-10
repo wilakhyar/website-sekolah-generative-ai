@@ -1,0 +1,20 @@
+[
+  {
+    "username": "admin",
+    "password": "admin123",
+    "role": "admin",
+    "kelas": null
+  },
+  {
+    "username": "Aulia Jilan Nugroho",
+    "password": "user",
+    "role": "user",
+    "kelas": "10"
+  },
+  {
+    "username": "Muhammad Wildan Akhyar",
+    "password": "user",
+    "role": "user",
+    "kelas": "11"
+  }
+]

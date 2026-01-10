@@ -1,0 +1,58 @@
+[
+  {
+    "nama": "1. Bilangan Real dan Operasi Akar",
+    "guru": "Ami Ariyani, S.Pd., M.Si.",
+    "deskripsi": "Bilangan membahas konsep bilangan real beserta sifat dan operasinya. \nPada materi ini, peserta didik mempelajari jenis-jenis bilangan \n(rasional dan irasional), operasi hitung bilangan real, bentuk akar, \nserta notasi ilmiah. Materi ini bertujuan untuk melatih ketelitian, \npemahaman konsep dasar matematika, dan kemampuan menerapkan bilangan \ndalam pemecahan masalah sehari-hari serta sebagai dasar untuk \nmempelajari materi matematika lanjutan.\n",
+    "kelas": "10",
+    "ppt": "assets/ppt\\01. Operasi Bilangan.pptx"
+  },
+  {
+    "nama": "2. Aljabar",
+    "guru": "Ami Ariyani, S.Pd., M.Si.",
+    "deskripsi": "Materi aljabar memperkenalkan bentuk aljabar dan operasi-operasinya, seperti penjumlahan, perkalian, dan pemfaktoran. Siswa juga mempelajari persamaan dan pertidaksamaan linear, termasuk yang melibatkan nilai mutlak, serta penerapannya dalam menyelesaikan berbagai permasalahan matematika dan kontekstual.\n",
+    "kelas": "10",
+    "ppt": "assets/ppt\\02. Aljabar.pptx"
+  },
+  {
+    "nama": "3. Sistem Persamaan Linear",
+    "guru": "Ami Ariyani, S.Pd., M.Si.",
+    "deskripsi": "Materi sistem persamaan linear membahas cara menyelesaikan SPLDV dan SPLTV menggunakan metode substitusi, eliminasi, dan gabungan. Siswa dilatih menerapkan konsep tersebut untuk memecahkan masalah kontekstual yang berkaitan dengan kehidupan sehari-hari, seperti perhitungan jumlah, harga, dan perencanaan.\n",
+    "kelas": "10",
+    "ppt": "assets/ppt\\03. Sistem Persamaan Linear.pptx"
+  },
+  {
+    "nama": "1. Matriks",
+    "guru": "Purwoko Wahyu Hutama, S.Pd.",
+    "deskripsi": "Materi matriks membahas pengertian dan jenis-jenis matriks serta berbagai operasi matriks seperti penjumlahan, pengurangan, dan perkalian. Siswa juga mempelajari konsep determinan dan invers matriks serta penerapannya dalam pemecahan masalah, termasuk sistem persamaan linear dan permasalahan kontekstual lainnya.n",
+    "kelas": "11",
+    "ppt": "assets/ppt\\01. Matriks.pptx"
+  },
+  {
+    "nama": "2. Transformasi Geometri",
+    "guru": "Purwoko Wahyu Hutama, S.Pd.",
+    "deskripsi": "Materi transformasi geometri mempelajari perubahan posisi dan bentuk suatu bangun melalui translasi, refleksi, rotasi, dan dilatasi, termasuk komposisi transformasi. Siswa dilatih memahami konsep ini serta menerapkannya dalam kehidupan sehari-hari, seperti dalam desain, peta, dan teknologi grafika.\n",
+    "kelas": "11",
+    "ppt": "assets/ppt\\02. Transformasi Geometri.pptx"
+  },
+  {
+    "nama": "1. Dimensi Tiga (Geometri Ruang)",
+    "guru": "Nike Sulistyawati, S.Pd., Gr.,",
+    "deskripsi": "Bilangan membahas konsep bilangan real beserta sifat dan operasinya. \nPada materi ini, peserta didik mempelajari jenis-jenis bilangan \n(rasional dan irasional), operasi hitung bilangan real, bentuk akar, \nserta notasi ilmiah. Materi ini bertujuan untuk melatih ketelitian, \npemahaman konsep dasar matematika, dan kemampuan menerapkan bilangan \ndalam pemecahan masalah sehari-hari serta sebagai dasar untuk \nmempelajari materi matematika lanjutan.\n",
+    "kelas": "12",
+    "ppt": "assets/ppt\\01. Dimensi Tiga.pptx"
+  },
+  {
+    "nama": "2. Statistika",
+    "guru": "Nike Sulistyawati, S.Pd., Gr.,",
+    "deskripsi": "Bilangan membahas konsep bilangan real beserta sifat dan operasinya. \nPada materi ini, peserta didik mempelajari jenis-jenis bilangan \n(rasional dan irasional), operasi hitung bilangan real, bentuk akar, \nserta notasi ilmiah. Materi ini bertujuan untuk melatih ketelitian, \npemahaman konsep dasar matematika, dan kemampuan menerapkan bilangan \ndalam pemecahan masalah sehari-hari serta sebagai dasar untuk \nmempelajari materi matematika lanjutan.\n",
+    "kelas": "12",
+    "ppt": "assets/ppt\\02. Statistika.pptx"
+  },
+  {
+    "nama": "3. Peluang",
+    "guru": "Nike Sulistyawati, S.Pd., Gr.,",
+    "deskripsi": "Bilangan membahas konsep bilangan real beserta sifat dan operasinya. \nPada materi ini, peserta didik mempelajari jenis-jenis bilangan \n(rasional dan irasional), operasi hitung bilangan real, bentuk akar, \nserta notasi ilmiah. Materi ini bertujuan untuk melatih ketelitian, \npemahaman konsep dasar matematika, dan kemampuan menerapkan bilangan \ndalam pemecahan masalah sehari-hari serta sebagai dasar untuk \nmempelajari materi matematika lanjutan.\n",
+    "kelas": "12",
+    "ppt": "assets/ppt\\03. Peluang.pptx"
+  }
+]

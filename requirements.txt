@@ -1,0 +1,5 @@
+streamlit
+openai
+sqlite-utils
+passlib
+python-dotenv
